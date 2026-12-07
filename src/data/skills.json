@@ -1,0 +1,17 @@
+[
+  {
+    "group": "Proficient",
+    "note": "Use every day, in production",
+    "items": ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "PostgreSQL", "REST APIs", "Microservices", "Docker", "Jenkins", "AWS", "JUnit", "Mockito"]
+  },
+  {
+    "group": "Familiar",
+    "note": "Used on real projects",
+    "items": ["Liquibase", "Oracle", "SQL Server", "ActiveMQ", "Redis", "React", "FastAPI"]
+  },
+  {
+    "group": "AI / LLM",
+    "note": "Recent work",
+    "items": ["RAG", "Vector databases (pgvector)", "OpenAI", "Claude"]
+  }
+]

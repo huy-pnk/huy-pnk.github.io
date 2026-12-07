@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Software Developer",
+    "org": "ZAMO",
+    "url": "",
+    "period": "2022 – Present",
+    "summary": "Client projects for enterprise, logistics and AI products, as a full-stack or backend developer.",
+    "bullets": [
+      "Migrated an enterprise app to a cloud platform with SSO login.",
+      "Upgraded it from Java 8 / Spring Boot 2 to Java 17 / Spring Boot 3.5 (Jakarta EE, Hibernate 6).",
+      "Built the FastAPI backend of a RAG chatbot: JWT auth, role-based access and vector search.",
+      "Designed an ActiveMQ-driven inbound microservice on PostgreSQL for a logistics client."
+    ],
+    "projects": [
+      "enterprise-modernization",
+      "chatbot-ai",
+      "doc-analytics",
+      "inbound-service",
+      "concrete-logistics"
+    ]
+  },
+  {
+    "title": "Software Developer",
+    "org": "Gotadi",
+    "url": "https://www.gotadi.com",
+    "period": "2018 – 2022",
+    "summary": "Flight booking and payment services for an online travel platform.",
+    "bullets": [
+      "Built and ran 3 core Spring Boot services: Booking, Pricing and Metadata.",
+      "Integrated Vietnam Airlines, Vietjet Air and Bamboo Airways, with a booking success rate over 90% in production.",
+      "Integrated the ShopeePay payment gateway, with verification, reconciliation and retry logic.",
+      "Shipped through Jenkins CI/CD and Docker across UAT, Staging and Production."
+    ],
+    "projects": [
+      "gotadi"
+    ]
+  },
+  {
+    "title": "Career Break",
+    "org": "",
+    "url": "",
+    "period": "2016 – 2018",
+    "summary": "Took time off to attend to personal matters.",
+    "bullets": [],
+    "projects": []
+  },
+  {
+    "title": "Software Developer",
+    "org": "Fujinet Systems JSC",
+    "url": "",
+    "period": "2014 – 2016",
+    "summary": "Software for Japanese electrical-industry clients.",
+    "bullets": [
+      "Migrated legacy systems from VB6 to VB.NET.",
+      "Developed and maintained internal tools supporting client operations in Japan."
+    ],
+    "projects": []
+  }
+]

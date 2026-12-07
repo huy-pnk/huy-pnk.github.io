@@ -1,0 +1,66 @@
+{
+  "name": "Huy Phan",
+  "fullName": "Phan Nhat Khanh Huy",
+  "title": "Huy Phan | Backend Engineer (Java / Spring Boot)",
+  "description": "Backend engineer with 10+ years in software and 8+ years building Java / Spring Boot microservices for travel, enterprise and logistics clients.",
+  "role": "Backend Engineer · Java / Spring Boot",
+  "headline": "I build the backend services behind bookings, payments and enterprise apps.",
+  "intro": "Backend engineer in Ho Chi Minh City with 10+ years in software and 8+ years on Java / Spring Boot microservices. Lately I also build LLM features with RAG and pgvector.",
+  "photo": "avatar.jpg",
+  "photoAlt": "Portrait of Huy Phan",
+  "profile": [
+    {
+      "label": "role",
+      "value": "Backend Engineer"
+    },
+    {
+      "label": "now",
+      "value": "Software Developer @ ZAMO"
+    },
+    {
+      "label": "stack",
+      "value": "Java, Spring Boot, PostgreSQL"
+    },
+    {
+      "label": "cloud",
+      "value": "AWS SA Associate"
+    },
+    {
+      "label": "location",
+      "value": "Ho Chi Minh City, VN"
+    }
+  ],
+  "stats": [
+    {
+      "value": "10+",
+      "label": "years in software"
+    },
+    {
+      "value": "8+",
+      "label": "years on Spring Boot"
+    },
+    {
+      "value": "3",
+      "label": "airlines integrated"
+    },
+    {
+      "value": ">90%",
+      "label": "booking success rate"
+    }
+  ],
+  "aboutTitle": "Reliable services, clean upgrades.",
+  "about": [
+    "I'm a backend engineer who has spent most of the last decade on Java and Spring Boot. At Gotadi I built the flight booking and payment services for an online travel platform, integrating Vietnam Airlines, Vietjet Air, Bamboo Airways and the ShopeePay e-wallet.",
+    "At ZAMO I work on client projects for enterprise, logistics and AI products: moving apps to the cloud, upgrading them to Java 17 and Spring Boot 3, fixing security findings and raising test coverage above 80%. Recently I've been building retrieval-augmented generation (RAG) features with pgvector, OpenAI and Claude."
+  ],
+  "contactTitle": "Let's build something solid.",
+  "contactText": "Open to talk about backend engineering roles and projects. Email is the fastest way to reach me.",
+  "email": "khanhhuy215@gmail.com",
+  "phone": "",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/huypnk/",
+    "github": "https://github.com/huy-pnk",
+    "resume": ""
+  },
+  "footerRight": "Built with Astro, hosted on GitHub Pages"
+}

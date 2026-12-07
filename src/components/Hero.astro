@@ -1,0 +1,39 @@
+---
+import site from '../data/site.json';
+import { asset } from '../utils';
+---
+
+<div id="top" class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">{site.role}</div>
+    <h1>{site.headline}</h1>
+    <p>{site.intro}</p>
+    <div class="actions">
+      <a class="btn" href="#projects">View projects</a>
+      <a class="btn ghost" href="#experience">Experience</a>
+    </div>
+    <dl class="stats">
+      {site.stats.map((s) => (
+        <div class="stat"><dt>{s.label}</dt><dd>{s.value}</dd></div>
+      ))}
+    </dl>
+  </div>
+  <div class="profile">
+    <div class="top">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>profile.yml</span>
+    </div>
+    {site.photo && (
+      <div class="who">
+        <img class="avatar" src={asset(site.photo)} alt={site.photoAlt} width="72" height="79" />
+        <div>
+          <div class="who-name">{site.fullName}</div>
+          <div class="who-role">{site.role}</div>
+        </div>
+      </div>
+    )}
+    {site.profile.map((r) => (
+      <div class="row"><span>{r.label}:</span><span>{r.value}</span></div>
+    ))}
+  </div>
+</div>

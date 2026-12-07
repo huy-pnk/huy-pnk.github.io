@@ -1,0 +1,12 @@
+[
+  {
+    "school": "Ho Chi Minh City University of Science",
+    "degree": "Bachelor of Science in Information Technology",
+    "period": "2009 – 2014",
+    "grade": "Distinction",
+    "details": [
+      "Thesis: Image classification using Bag-of-Words and Spatial Pyramid Matching.",
+      "Built an Android app that collected images and sent them to a C# backend for model training and prediction."
+    ]
+  }
+]

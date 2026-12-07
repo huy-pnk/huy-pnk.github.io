@@ -1,0 +1,44 @@
+---
+import jobs from '../data/experience.json';
+import projects from '../data/projects.json';
+
+const titleOf = (id: string) => projects.find((p) => p.id === id)?.title ?? id;
+---
+
+<section id="experience" class="section alt">
+  <div class="container">
+    <div class="head">
+      <div class="eyebrow">Experience</div>
+      <h2 class="h2">10+ years of shipping software.</h2>
+      <p class="lede">Travel, enterprise, logistics and AI. Click a project name to see the details.</p>
+    </div>
+    <ol class="timeline">
+      {jobs.map((j) => (
+        <li class={`job${j.org ? '' : ' break'}`}>
+          <span class="dot" aria-hidden="true"></span>
+          <div class="job-head">
+            <div class="job-title">{j.title}</div>
+            <div class="job-period">{j.period}</div>
+          </div>
+          {j.org && (
+            <div class="job-org">
+              {j.url ? <a href={j.url} target="_blank" rel="noopener noreferrer">{j.org} &nearr;</a> : j.org}
+            </div>
+          )}
+          <p class="job-sum">{j.summary}</p>
+          {j.bullets.length > 0 && (
+            <ul class="job-list">{j.bullets.map((b) => <li>{b}</li>)}</ul>
+          )}
+          {j.projects.length > 0 && (
+            <div class="job-projects">
+              <span class="label">Projects</span>
+              {j.projects.map((id) => (
+                <button class="proj-link" type="button" data-open={id}>{titleOf(id)}</button>
+              ))}
+            </div>
+          )}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

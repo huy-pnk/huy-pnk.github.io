@@ -1,0 +1,78 @@
+---
+import projects from '../data/projects.json';
+---
+
+<section id="projects" class="section">
+  <div class="container">
+    <div class="head">
+      <div class="eyebrow">Projects</div>
+      <h2 class="h2">Selected work.</h2>
+      <p class="lede">Client and product work. Open a card for the overview, what I did and the stack.</p>
+    </div>
+
+    <div class="grid-3">
+      {projects.map((p) => (
+        <article class="pcard">
+          <div class="pcard-top">
+            <div class="cat">{p.category}</div>
+            <div class="client">{p.client}</div>
+          </div>
+          <h3 class="ptitle">{p.title}</h3>
+          <p class="psum">{p.summary}</p>
+          <ul class="highlights">{p.highlights.map((h) => <li>{h}</li>)}</ul>
+          <div class="tags">{p.stack.slice(0, 5).map((t) => <span class="tag">{t}</span>)}</div>
+          <button class="link-btn more" type="button" data-open={p.id}>View details &rarr;</button>
+        </article>
+      ))}
+    </div>
+  </div>
+
+  {projects.map((p) => (
+    <dialog class="modal" id={`project-${p.id}`} aria-labelledby={`project-${p.id}-title`}>
+      <div class="modal-body">
+        <div class="modal-head">
+          <div>
+            <div class="eyebrow">{p.category}</div>
+            <h3 class="mt" id={`project-${p.id}-title`}>{p.title}</h3>
+            <div class="mmeta">{p.role} · {p.client} · {p.period}</div>
+          </div>
+          <button class="modal-close" type="button" data-close aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-sec">
+          <div class="st">Overview</div>
+          <p>{p.overview}</p>
+        </div>
+        {p.sections.map((s) => (
+          <div class="modal-sec">
+            <div class="st">{s.title}</div>
+            <ul class="points">{s.points.map((pt) => <li>{pt}</li>)}</ul>
+          </div>
+        ))}
+        <div class="modal-sec">
+          <div class="st">Stack</div>
+          <div class="tags">{p.stack.map((t) => <span class="tag">{t}</span>)}</div>
+        </div>
+        {p.links.length > 0 && (
+          <div class="plinks">
+            {p.links.map((l) => <a class="link-btn" href={l.url} target="_blank" rel="noopener noreferrer">{l.label} &nearr;</a>)}
+          </div>
+        )}
+      </div>
+    </dialog>
+  ))}
+</section>
+
+<script>
+  // Any element with data-open="<project id>" opens that project's dialog.
+  document.querySelectorAll<HTMLElement>('[data-open]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const d = document.getElementById(`project-${btn.dataset.open}`) as HTMLDialogElement | null;
+      d?.showModal();
+    });
+  });
+  document.querySelectorAll<HTMLDialogElement>('dialog.modal').forEach((d) => {
+    d.querySelector('[data-close]')?.addEventListener('click', () => d.close());
+    // Click on the dark backdrop closes the dialog.
+    d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  });
+</script>

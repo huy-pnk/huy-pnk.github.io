@@ -1,0 +1,23 @@
+---
+import skills from '../data/skills.json';
+---
+
+<section id="skills" class="section">
+  <div class="container">
+    <div class="head">
+      <div class="eyebrow">Skills</div>
+      <h2 class="h2">The tools I reach for.</h2>
+    </div>
+    <div class="grid-3">
+      {skills.map((g) => (
+        <div class="skill">
+          <div class="skill-head">
+            <h3 class="skill-title">{g.group}</h3>
+            <span class="skill-note">{g.note}</span>
+          </div>
+          <div class="tags">{g.items.map((t) => <span class="tag">{t}</span>)}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

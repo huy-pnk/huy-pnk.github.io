@@ -1,0 +1,225 @@
+[
+  {
+    "id": "gotadi",
+    "company": "Gotadi",
+    "client": "Gotadi online travel platform",
+    "role": "Backend Developer",
+    "period": "2018 – 2022",
+    "category": "Travel · Payments",
+    "title": "Flight Booking & Payments",
+    "summary": "Spring Boot microservices that take a flight booking from customer request to airline confirmation, with ShopeePay checkout.",
+    "highlights": [
+      "3 airlines",
+      ">90% booking success",
+      "3 core services"
+    ],
+    "overview": "Developed the flight booking and payment services for Gotadi's online travel platform, integrating 3 Vietnamese airlines and the ShopeePay payment gateway.",
+    "sections": [
+      {
+        "title": "Backend development",
+        "points": [
+          "Designed and implemented flight booking microservices in Java / Spring Boot, covering the full booking lifecycle from customer request to airline confirmation.",
+          "Developed REST APIs for the booking service, pricing engine and metadata service.",
+          "Integrated with Vietnam Airlines, Vietjet Air and Bamboo Airways, reaching a booking success rate of over 90% in production.",
+          "Implemented real-time pricing calculations and inventory management.",
+          "Built data models with Hibernate / JPA on PostgreSQL, with Liquibase migrations."
+        ]
+      },
+      {
+        "title": "Payment integration",
+        "points": [
+          "Integrated the ShopeePay payment gateway into the booking flow.",
+          "Implemented secure payment processing with transaction verification and reconciliation.",
+          "Handled payment failure scenarios and retry logic."
+        ]
+      },
+      {
+        "title": "Architecture & deployment",
+        "points": [
+          "Developed and maintained 3 core Spring Boot services (Booking, Pricing, Metadata).",
+          "Deployed through Jenkins CI/CD pipelines across UAT, Staging and Production.",
+          "Managed Docker deployment and containerization of the services."
+        ]
+      }
+    ],
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Hibernate / JPA",
+      "Liquibase",
+      "Docker",
+      "Jenkins",
+      "ShopeePay"
+    ],
+    "links": [
+      {
+        "label": "gotadi.com",
+        "url": "https://www.gotadi.com"
+      }
+    ]
+  },
+  {
+    "id": "enterprise-modernization",
+    "company": "ZAMO",
+    "client": "Enterprise client",
+    "role": "Full-Stack Developer",
+    "period": "ZAMO · 2022 – Present",
+    "category": "Enterprise · Modernization",
+    "title": "Enterprise App Modernization",
+    "summary": "Moved internal Spring Boot web apps to a cloud platform and upgraded them to Java 17 and Spring Boot 3, with better security and test coverage.",
+    "highlights": [
+      "Java 8 → 17",
+      "Spring Boot 2 → 3.5",
+      "80%+ test coverage"
+    ],
+    "overview": "A set of internal web apps built with Spring Boot and React. I worked on moving them to a cloud platform, upgrading the stack, and improving their security and quality.",
+    "sections": [
+      {
+        "title": "Responsibilities",
+        "points": [
+          "Migrated an app from an on-premise application server to a cloud platform, and added single sign-on (SSO) login.",
+          "Upgraded the app from Java 8 / Spring Boot 2 to Java 17 / Spring Boot 3.5, including the Jakarta EE migration and Hibernate 6 fixes.",
+          "Fixed findings from static security analysis (Fortify) and led the SonarQube clean-up of blocker and critical issues.",
+          "Raised unit test coverage above 80% on two apps with JUnit and Mockito.",
+          "Moved an app to role-based security and built new features across several apps."
+        ]
+      }
+    ],
+    "stack": [
+      "Java 17",
+      "Spring Boot 3",
+      "Hibernate 6",
+      "React",
+      "SSO",
+      "SonarQube",
+      "Fortify",
+      "JUnit / Mockito"
+    ],
+    "links": []
+  },
+  {
+    "id": "chatbot-ai",
+    "company": "ZAMO",
+    "client": "Internal AI product",
+    "role": "Full-Stack Developer",
+    "period": "ZAMO · 2022 – Present",
+    "category": "AI · RAG",
+    "title": "Chatbot AI",
+    "summary": "Backend for a chatbot that answers questions from uploaded documents, using retrieval-augmented generation and vector search.",
+    "highlights": [
+      "RAG",
+      "Vector search",
+      "JWT + RBAC"
+    ],
+    "overview": "Built the core backend for a FastAPI-based chatbot application with document processing, vector search (RAG) and information retrieval.",
+    "sections": [
+      {
+        "title": "Responsibilities",
+        "points": [
+          "API architecture: designed and implemented REST endpoints in FastAPI with automatic OpenAPI documentation, making frontend integration simpler.",
+          "Authentication & security: implemented JWT-based authentication with secure password hashing and role-based access control.",
+          "Vector search & RAG: developed the backend services for retrieval-augmented generation, returning context-aware answers from uploaded documents."
+        ]
+      }
+    ],
+    "stack": [
+      "Python",
+      "FastAPI",
+      "pgvector",
+      "RAG",
+      "OpenAI",
+      "JWT"
+    ],
+    "links": []
+  },
+  {
+    "id": "doc-analytics",
+    "company": "ZAMO",
+    "client": "Enterprise client",
+    "role": "Full-Stack Developer",
+    "period": "ZAMO · 2022 – Present",
+    "category": "Enterprise · Dashboards",
+    "title": "Document Platform Dashboards",
+    "summary": "End-to-end dashboard features across 4 connected projects: UI plugin, backend services, database and analytics.",
+    "highlights": [
+      "4 projects",
+      "Requirements → production"
+    ],
+    "overview": "Developed new dashboard features end-to-end across 4 connected projects (frontend plugin, backend services, database layer and analytics components) on an enterprise document-management platform, owning each feature from requirements to production release. The features improved monitoring and visualization of the platform's data statistics.",
+    "sections": [
+      {
+        "title": "Technical scope",
+        "points": [
+          "Frontend: built interactive UI components with Dojo Toolkit and Dijit widgets inside a plugin for IBM Content Navigator.",
+          "Backend: designed and maintained REST APIs with Spring Framework and Hibernate ORM, managed complex Liquibase migrations, and integrated with IBM FileNet and case-management APIs.",
+          "Database: implemented SQL Server schema changes and migration scripts for new analytics features."
+        ]
+      }
+    ],
+    "stack": [
+      "Spring Framework",
+      "Hibernate",
+      "Liquibase",
+      "SQL Server",
+      "Dojo / Dijit",
+      "IBM FileNet"
+    ],
+    "links": []
+  },
+  {
+    "id": "inbound-service",
+    "company": "ZAMO",
+    "client": "Logistics client",
+    "role": "Backend Developer",
+    "period": "ZAMO · 2022 – Present",
+    "category": "Logistics · Messaging",
+    "title": "Inbound Microservice",
+    "summary": "An inbound-processing module as a Java microservice on PostgreSQL, talking to other services through ActiveMQ messages.",
+    "highlights": [
+      "Message-driven",
+      "Microservice"
+    ],
+    "overview": "Designed and implemented the Inbound module of a logistics system as a Java microservice backed by PostgreSQL, using ActiveMQ for asynchronous, message-driven communication.",
+    "sections": [],
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "ActiveMQ"
+    ],
+    "links": []
+  },
+  {
+    "id": "concrete-logistics",
+    "company": "ZAMO",
+    "client": "Construction-materials supplier (Southeast Asia)",
+    "role": "Full-Stack Developer",
+    "period": "ZAMO · 2022 – Present",
+    "category": "Logistics · AI",
+    "title": "AI-Assisted Concrete Ordering",
+    "summary": "Brought AI concrete-mix calculations into the ordering and production workflow for a large construction-materials supplier.",
+    "highlights": [
+      "AI integration",
+      "Client-facing"
+    ],
+    "overview": "A large construction-materials supplier uses AI to optimize its logistics operations. I worked on bringing those AI services into its ordering and production workflow.",
+    "sections": [
+      {
+        "title": "Responsibilities",
+        "points": [
+          "Integrated the client's existing AI services for calculating concrete mix proportions into the ordering and production workflow.",
+          "Worked directly with the client to gather requirements, design solutions and resolve issues.",
+          "Built new UI screens in Nuxt.js, including dynamic forms and modals.",
+          "Aligned API structures and data models with the frontend for smooth integration."
+        ]
+      }
+    ],
+    "stack": [
+      "Nuxt.js",
+      "REST APIs",
+      "AI services"
+    ],
+    "links": []
+  }
+]
